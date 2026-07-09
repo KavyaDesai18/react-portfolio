@@ -1,0 +1,216 @@
+/* Reset default browser margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Set up the overall page font and background color */
+body {
+  font-family: 'Outfit', Arial, sans-serif;
+  background-color: #f4f7f6; /* Light gray background */
+  color: #333333; /* Dark gray text for readability */
+  line-height: 1.6;
+}
+
+/* Make page scrolling smooth when links are clicked */
+html {
+  scroll-behavior: smooth;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff; /* White background */
+  padding: 20px 40px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #666666;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #0056b3; /* Change link color on hover */
+}
+
+/* --- Hero Section --- */
+.hero-section {
+  background-color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+.hero-section h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.highlight-text {
+  color: #007bff; /* Blue accent color */
+}
+
+.hero-section h2 {
+  font-size: 24px;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.hero-section p {
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  color: #555555;
+}
+
+/* Blue button with rounded corners */
+.contact-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #007bff; /* Royal blue */
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Simple hover effect only on the button */
+.contact-btn:hover {
+  background-color: #0056b3; /* Darker blue */
+}
+
+/* --- General Section Layout --- */
+.about-section, 
+.skills-section, 
+.contact-section {
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+.about-section h2, 
+.skills-section h2, 
+.contact-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333333;
+}
+
+.about-section p {
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #555555;
+}
+
+/* --- Skills Section --- */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 800px;
+  margin: 20px auto 0 auto;
+}
+
+/* Simple white skill cards with rounded corners and shadows */
+.skill-card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 15px 25px;
+  font-size: 16px;
+  font-weight: 500;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Contact Section --- */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 800px;
+  margin: 20px auto 0 auto;
+}
+
+/* White contact cards with rounded corners and shadows */
+.contact-card {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.contact-card h3 {
+  font-size: 18px;
+  color: #666666;
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  font-size: 16px;
+  color: #333333;
+}
+
+.contact-card a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.contact-card a:hover {
+  text-decoration: underline;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  color: #777777;
+  font-size: 14px;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+  
+  .nav-links {
+    margin-top: 15px;
+  }
+  
+  .nav-links a {
+    margin: 0 10px;
+  }
+  
+  .hero-section h1 {
+    font-size: 30px;
+  }
+  
+  .contact-card {
+    width: 100%; /* Full width cards on small screens */
+  }
+}
